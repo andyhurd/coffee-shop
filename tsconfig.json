@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@coffee-shop/api/domain": ["./libs/coffee-shop/api/domain"],
+      "@coffee-shop/api/client": ["./libs/coffee-shop/api/client"],
+      "@coffee-shop/api/routes": ["./libs/coffee-shop/api/routes"],
+      "@coffee-shop/utils": ["./libs/coffee-shop/utils"],
+      "@coffee-shop/mocks": ["./libs/coffee-shop/mocks"],
+      "@coffee-shop/ui": ["./libs/coffee-shop/ui"],
+      "@coffee-shop/ui/state": ["./libs/coffee-shop/ui/state"],
+      "@coffee-shop/persistence": ["./libs/coffee-shop/persistence"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules"]
+}

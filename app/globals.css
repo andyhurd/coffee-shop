@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Palm Leaf, Desert Sand & Wine Plum (light) */
+:root {
+  --background: #f3f4f1;
+  --foreground: #1b1c17;
+  --surface: #ffffff;
+  --surface-muted: #e7e8e3;
+  --border: #ced1c7;
+  --muted: #505445;
+  --accent: #a65d26;
+  --accent-foreground: #faf1ea;
+  --info: #505445;
+  --warning: #a65d26;
+  --success: #3c6e47;
+  --danger: #923a41;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-info: var(--info);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Palm Leaf, Desert Sand & Wine Plum (dark) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1b1c17;
+    --foreground: #f3f4f1;
+    --surface: #262921;
+    --surface-muted: #35382e;
+    --border: #505445;
+    --muted: #b6baab;
+    --accent: #d99059;
+    --accent-foreground: #1d1007;
+    --info: #ced1c7;
+    --warning: #e3ac82;
+    --success: #8ab17d;
+    --danger: #d39297;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
